@@ -1,68 +1,46 @@
-# Rag with Memory 📖
+Rag with Memory is an application utilizing the Llama 2 7b chat model to perform Retrieval-Augmented Generation (RAG) on uploaded documents within a conversational interface. The app incorporates short-term memory by summarizing previous K exchanges into a single coherent conversation, enhancing follow-up interactions. The system is inspired by LangChain's memory utilities and employs a powerful, NumPy-based document database from Vlite.
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+A user-friendly interface allows easy prompt customization and experimentation with key text generation parameters. Additionally, a token usage tracker is displayed on the UI for transparency during sessions.
 
-## Description
+Table of Contents
+Installation
 
-Rag with Memory is a project that leverages Llama 2 7b chat assistant to perform RAG (Retrieval-Augmented Generation) on uploaded documents. Additionally, it operates in a chat-based setting with short-term memory by summarizing all previous K conversations into a standalone conversation to build upon the memory.
-Inspired from langchain - https://python.langchain.com/docs/use_cases/question_answering/#adding-memory
+Usage
 
-The database used is from the amazing Vlite repository which builds on numpy - https://github.com/sdan/vlite
+Features
 
-The user interface (UI) provides the ability to change the current prompt and experiment with the most important text generation parameters. The little left corner of the UI keeps track of the tokens generated over the session.
+Contributing
 
-## Table of Contents
+License
 
-- [Installation](#installation)
-- [Usage](#usage)
-- [Features](#features)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
+Contact
 
-## Installation
+Installation
+To set up Rag with Memory:
 
-To get started with Rag with Memory, follow these steps:
-
-```bash
+bash
 git clone https://github.com/JINO-ROHIT/rag-with-memory.git
 cd rag-with-memory
 streamlit run app.py
-```
-Make sure to add the hf token in the .env file.
+Be sure to add your HuggingFace token in the .env file.
+
+Open the application in your browser.
+
+Upload a document to enable RAG processing.
+
+Interact in the chat interface and explore memory features.
+
+Adjust prompts and text generation parameters through the UI.
+
+Features
+RAG processing for uploaded documents using a NumPy/Vlite backend.
+
+Conversational environment with short-term session memory.
+
+UI-driven prompt and parameter customization.
+
+Real-time token count tracking in the user interface.
+
+Email- connectwithshreyansh24@gmail.com
 
 
-1. Open the application in your web browser.
-2. Upload a document for RAG processing.
-3. Explore the chat-based setting with short-term memory.
-4. Use the UI to experiment with different prompts and text generation parameters.
-
-## Features
-1. Regular old RAG on the given document using a numpy database(Vlite)
-2. Chat-based setting with short-term memory
-3. UI for changing prompts and experimenting with text generation parameters
-4. Token count tracking in the UI
-
-![UI Page](./images/ui.png)
-
-## Contributing
-If you'd like to contribute to Rag with Memory, follow these steps:
-
-Fork the repository.
-
-Create a new branch (git checkout -b feature/new-feature).
-
-Make your changes and commit them (git commit -am 'Add new feature').
-
-Push to the branch (git push origin feature/new-feature).
-
-Create a new pull request.
-
-
-## License
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-### Contact
-For any questions or feedback, feel free to reach out:
-
-Email: find.jinorohit@gmail.com
