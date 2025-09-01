@@ -19,7 +19,7 @@ Installation
 To set up Rag with Memory:
 
 bash
-git clone https://github.com/JINO-ROHIT/rag-with-memory.git
+git clone https://github.com/shreyansh-245/RAG-Based-chat-with-memory
 cd rag-with-memory
 streamlit run app.py
 Be sure to add your HuggingFace token in the .env file.
